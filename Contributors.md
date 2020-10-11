@@ -7,4 +7,4 @@ To keep our repository well organized, we have a few rules to follow.
 
 ## Install git-lfs
 
-To handle large files better, we use git-lfs.
+To handle large files better, we use git-lfs. First, install the package, such as `sudo pacman -S git-lfs` on Arch Linux. Then, run the `git lfs install` command.
