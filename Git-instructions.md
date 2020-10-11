@@ -30,17 +30,17 @@ In order to pull changes made on the official repository to your own repository,
 git checkout -b opensuspect-main
 # To look at your current branch
 git branch
-# You then want to pull the new changes from the official repository (Make sure to run this while the opensuspect-main branch is selected!)
-git pull https://github.com/opensuspect/opensuspect.git
+# You then want to fetch the new changes from the official repository (Make sure to run this while the opensuspect-main branch is selected!)
+git fetch https://github.com/opensuspect/opensuspect.git
 # Or, if you are using ssh
-git pull git@github.com:opensuspect/opensuspect.git
+git fetch git@github.com:opensuspect/opensuspect.git
 # Once you have done that, switch back to the main branch
 git checkout main
 # Then you should update your local branch with the official one
 git merge opensuspect-main
 # This is where all the problems happen.
 # If it says there are conflicts, then you need to fix them, and good luck.
-# If it says there are uncommited changes, then you need to first make a commit of your changes before running git merge
+# If it says there are uncommitted changes, then you need to first make a commit of your changes before running git merge
 # If everything worked, then you can push these to github
 git push
 ```
