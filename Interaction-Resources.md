@@ -50,7 +50,7 @@ This is a wrapper for other interact resources. It is useful for creating an obj
 **Map Resource (map_res):** Stores the map interaction resource. Customize this value to customize map interaction.
 
 #### InteractTask
-Currently a WIP and are not fully implemented. Documentation will be updated when they are functional.
+Currently a WIP and is not fully implemented. Documentation will be updated when it is functional.
 
 #### InteractUI
 This resource interacts with the UI system.
