@@ -10,7 +10,7 @@ export var interact_resource: Resource
 ```
 3. In the editor inspector, set that variable to an Interact resource type. This can be done by dragging or loading the base version of the resource from ```src/addons/opensusinteraction/resources/interact/interact.tres``` or by finding the Interact type in the dropdown.
 4. Customize the Interact resource in the editor. Make sure to set interact type to match the interaction you want. If you want to create a task, set it to task, if you want to open a UI, set it to UI, or if you want to interact with a map node, set it to map.
-5. Customize the sub-resource that corresponds the the type of interaction you want. In depth info about how to use each type of interact resource can be found lower on this page.
+5. Customize the sub-resource that corresponds the the type of interaction you want. In depth info about each type of interact resource can be found lower on this page.
 6. Set up the rest of your script:
 ```gdscript
 # where the interact resource is stored
