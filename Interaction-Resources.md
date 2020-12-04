@@ -39,7 +39,7 @@ func interact():
 
 ## Resource Types
 
-#### Interact
+### Interact
 This is a wrapper for other interact resources. It is useful for creating an object that will be used for multiple things (like a button). It is currently used for standbutton (```src/assets/maps/common/interactables/standbutton/```) and interactpoint (```src/assets/maps/common/interactables/interactpoint/```)
 
 **Interact Type (interact_type):** Set this to the type of interaction you want. Task is for declaring and registering a task, map is for interacting with a map node, and UI is for opening or showing a UI element.
