@@ -16,10 +16,10 @@ export var interact_resource: Resource
 # where the interact resource is stored
 export(Resource) var interact_resource
 
-# it is good practice to call init_resource() on the resource inside _ready()
-# we are passing self to give the resource access to the scene tree, without access map interactions would be impossible
-# this is NECESSARY for task resources if you want the task to be registered when the game starts.
 func _ready():
+    # it is good practice to call init_resource() on the resource inside _ready()
+    # we are passing self to give the resource access to the scene tree, without access map interactions would be impossible
+    # this is NECESSARY for task resources if you want the task to be registered when the game starts.
     interact_resource.init_resource(self)
     # if you want to see what data the interact resource is using, you can call get_interact_data() on it
     # it is optional to pass self if you have already called and passed self in init_resource()
