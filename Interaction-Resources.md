@@ -26,6 +26,7 @@ func _ready():
     print(interact_resource.get_interact_data(self))
 
 # data to pass to the interact resource
+# it is completely optional to pass custom data
 var custom_data = {"your custom": "data here"}
 
 # when you want to execute the interaction, call interact() on the resource
@@ -55,13 +56,13 @@ Currently a WIP and is not fully implemented. Documentation will be updated when
 #### InteractUI
 This resource interacts with the UI system.
 
-**Ui Name (ui_name):** The name of the UI element you want to open. A dictionary containing these names is stored in ```menus``` (```ui_list``` pending #228) inside UIManager (```src/assets/autoload/uimanager.gd```)
+**Ui Name (ui_name):** The name of the UI element you want to open. A dictionary containing these names is stored in ```ui_list``` inside UIManager (```src/assets/autoload/uimanager.gd```)
 
 **Ui Data (ui_data):** Data to pass to the UI element defined in ui_name.
 
 **Advanced/Reinstance (reinstance):** Whether or not to free and recreate the UI element if it is already opened.
 
-**Advanced/Only Instance (only_instance) (pending #228):** Enabling this means that the UI system will only create/instance the UI element, and will not make any effort to open it. This is useful for overlays or other UI elements that shouldn't keep the player from moving around.
+**Advanced/Only Instance (only_instance):** Enabling this means that the UI system will only create/instance the UI element, and will not make any effort to open it. This is useful for overlays or other UI elements that shouldn't keep the player from moving around.
 
 #### InteractMap
 This resource interacts with the map interaction system.
