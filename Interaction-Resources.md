@@ -1,6 +1,6 @@
 The interaction resources are added by plugin named "OpenSuspect Interaction." The files for said plugin can be found in ```src/addons/opensusinteraction```.
 
-### Quick Start Guide
+## Quick Start Guide
 1. Attach a script to any NODE of your choice
 2. Add an exported variable to contain the resource
 ```gdscript
@@ -37,7 +37,7 @@ func interact():
     interact_resource.interact(self, custom_data)
 ```
 
-### Resource Types
+## Resource Types
 
 #### Interact
 This is a wrapper for other interact resources. It is useful for creating an object that will be used for multiple things (like a button). It is currently used for standbutton (```src/assets/maps/common/interactables/standbutton/```) and interactpoint (```src/assets/maps/common/interactables/interactpoint/```)
@@ -50,10 +50,10 @@ This is a wrapper for other interact resources. It is useful for creating an obj
 
 **Map Resource (map_res):** Stores the map interaction resource. Customize this value to customize map interaction.
 
-#### InteractTask
+### InteractTask
 Currently a WIP and is not fully implemented. Documentation will be updated when it is functional.
 
-#### InteractUI
+### InteractUI
 This resource interacts with the UI system.
 
 **Ui Name (ui_name):** The name of the UI element you want to open. A dictionary containing these names is stored in ```ui_list``` inside UIManager (```src/assets/autoload/uimanager.gd```)
@@ -64,7 +64,7 @@ This resource interacts with the UI system.
 
 **Advanced/Only Instance (only_instance):** Enabling this means that the UI system will only create/instance the UI element, and will not make any effort to open it. This is useful for overlays or other UI elements that shouldn't keep the player from moving around.
 
-#### InteractMap
+### InteractMap
 This resource interacts with the map interaction system.
 
 **Interact With (interact_with):** NodePath to the node you want to interact with.
