@@ -58,7 +58,9 @@ This resource interacts with the UI system.
 
 **Ui Name (ui_name):** The name of the UI element you want to open. A dictionary containing these names is stored in ```ui_list``` inside UIManager (```src/assets/autoload/uimanager.gd```)
 
-**Ui Data (ui_data):** Data to pass to the UI element defined in ui_name.
+**Ui Data (ui_data):** Data to pass to the UI element defined in ui_name. The script of the UI you are opening must be set up properly to receive this data. All this entails is declaring a variable ```ui_data``` and setting it to any dictionary, such as ```{}```. IT CANNOT BE LEFT UNSET, OTHERWISE THE UI SYSTEM WILL NOT UPDATE IT. 
+
+Currently, the UI system will completely overwrite this variable, so anything stored in it WILL be lost.  
 
 **Advanced/Reinstance (reinstance):** Whether or not to free and recreate the UI element if it is already opened.
 
