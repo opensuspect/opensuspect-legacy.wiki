@@ -64,7 +64,7 @@ Currently, the UI system will completely overwrite this variable, so anything st
 
 **Advanced/Reinstance (reinstance):** Whether or not to free and recreate the UI element if it is already opened.
 
-**Advanced/Only Instance (only_instance):** Enabling this means that the UI system will only create/instance the UI element, and will not make any effort to open it. This is useful for overlays or other UI elements that shouldn't keep the player from moving around.
+**Advanced/Only Instance (only_instance):** Enabling this means that the UI system will only create/instance the UI element, and will not make any effort to open it. This is useful for overlays or other UI elements that shouldn't keep the player from moving around. It is also useful if you want to control when UI nodes are being loaded and instanced.
 
 ### InteractMap
 This resource interacts with the map interaction system.
