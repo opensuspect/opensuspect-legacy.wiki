@@ -1,6 +1,13 @@
 **Welcome to the opensuspect wiki!**
 
-Interested in contributing? check out this: [[contributors]]
+Interested in contributing? check out our notes for [[contributors]] and our [[programming guidelines|Programming Guidelines]]
+
+For the use of git on or repository, check out our [[Git instructions]]!
+
+How our code base works?
+* [[Networking]]
+* [[Items]]
+* [[Interaction-Resources]]
 
 # What is OpenSuspect?
 
