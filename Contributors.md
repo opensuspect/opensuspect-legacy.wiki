@@ -1,5 +1,5 @@
 # Contributing to OpenSuspect
-OpenSuspect's Development is organised across three different services; Github for hosting and issues, Nextcloud for document collaboration / sharing, and Matrix for general discussion and coordination. This is a guide that will take you through the steps needed to start contributing.
+OpenSuspect's Development is organised across three different services; Github for hosting and issues, Nextcloud for document collaboration / sharing, and Matrix for general discussion and coordination. This is a guide that will take you through the steps needed to use these services, and start contributing.
 
 ## Step 1: Join Matrix Rooms
 OpenSuspect uses a set of chat rooms in Matrix, each with a particular purpose. There are 5 rooms dedicated to the contribution teams; Programming, Art, Game Design, Branding and Translation. Depending on the areas you are interested to contribute to, join the correlating chat rooms. If you are feeling brave, join them all!
