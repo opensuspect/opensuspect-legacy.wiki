@@ -13,7 +13,7 @@ Links to the Contribution Teams:
 
 Links to the Project Rooms:
 [OpenSuspect General Discussion](https://matrix.to/#/#opensuspect:matrix.org), [Leaders](https://matrix.to/#/#open_sus_lead:matrix.org), [Announcements](https://matrix.to/#/#open_sus_announce:matrix.org), [Troubleshooting](https://matrix.to/#/#opensus_troubleshoot:matrix.org
-), [Suggestions](https://matrix.to/#/#open_sus-suggestions:matrix.org),[Random](https://matrix.to/#/#open_sus_rand:matrix.org), [Memes](https://matrix.to/#/#memes_opensus:matrix.org).
+), [Suggestions](https://matrix.to/#/#open_sus-suggestions:matrix.org), [Random](https://matrix.to/#/#open_sus_rand:matrix.org), [Memes](https://matrix.to/#/#memes_opensus:matrix.org).
 
 ## Step 2: Clone the Project
 OpenSuspect uses git to manage the project's code and assets. As well, git-lfs is needed for large file management. Follow the git-lfs howto below, to prepare a folder ready to clone down the project.
