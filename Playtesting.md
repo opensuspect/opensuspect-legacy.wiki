@@ -1,5 +1,7 @@
 OpenSuspect is currently pre-alpha, and thus does not have binaries ready to download and play. However, the project can still be tested and played by cloning the repo, and opening the project in Godot. This is a tutorial to get the game up and running on your own machine.
 
+The [troubleshooting](https://matrix.to/#/#opensus_troubleshoot:matrix.org) and [playtesting](https://matrix.to/#/#open_sus_playing:matrix.org) rooms on matrix may be of use to you if you get stuck, make sure to check them out.
+
 ## Step 1: Install Godot
 Godot is the game engine used by the OpenSuspect project. It is required to edit and test the game.
 ### How to get Godot
