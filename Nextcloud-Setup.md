@@ -27,6 +27,6 @@ After pressing "Next", your browser should open, and automatically log you in, i
 After configuring the folders to your liking, press connect, and you are done.
 
 ### Other useful things to set up
-Nextcloud provides file manager integrations for it's sync client. Check your distro's repos for such packages (just type nextcloud nautilus etc. in search). These allow for handy status symbols on shared folders.
+Nextcloud provides file manager integrations for its sync client. Check your distro's repos for such packages (just type nextcloud nautilus etc. in search). These allow for handy status symbols on shared folders.
 
 Also make sure that Nextcloud sync is set to autostart on login. Check your autostart configuration, and add it if it isn't setup.
